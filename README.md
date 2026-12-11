@@ -48,7 +48,7 @@ If you unlinked Vercel locally, first run `npx vercel link` and choose the exist
 ## Email confirmation
 
 Supabase → Authentication → URL Configuration:
-- Site URL: `(https://blog-dex.vercel.app/)`
+- Site URL: 'https://blog-dex.vercel.app`
 - Redirect URLs: `https://blogdex.vercel.app/**` (and `http://localhost:5173/**` for local development).
 
 The confirmation email template should link to `{{ .ConfirmationURL }}`. Expired or already used links require a fresh email: enter your email on the login screen and click **Need a new confirmation link?**. Try logging in first if you may already have confirmed.
